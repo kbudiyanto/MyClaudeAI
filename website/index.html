@@ -88,6 +88,11 @@
     .pesan .tombol-garis { border-color: #fff; color: #fff; }
     .pesan .tombol-garis:hover { background: var(--coklat-gelap); }
     .kontak-teks { margin-top: 24px; color: #f3e3cf; font-size: 0.95rem; }
+    .info-toko { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; max-width: 760px; margin: 36px auto 0; text-align: left; }
+    .info-kotak { background: rgba(255,255,255,0.1); border-radius: 14px; padding: 20px 22px; }
+    .info-kotak h3 { font-size: 1.1rem; margin-bottom: 6px; color: #fff; }
+    .info-kotak p { color: #f3e3cf; }
+    .info-kotak a { color: #fff; font-weight: 600; }
 
     footer { padding: 28px 0; text-align: center; color: var(--teks-pudar); font-size: 0.9rem; background: var(--krem); }
   </style>
@@ -200,13 +205,24 @@
       <a class="tombol tombol-wa" href="https://wa.me/628161901204?text=Halo%20Bakerjoo%2C%20saya%20mau%20pesan" target="_blank" rel="noopener">💬 WhatsApp 0816-1901-204</a>
       <a class="tombol tombol-garis" href="mailto:bakerjoo.id@gmail.com?subject=Pesanan%20Bakerjoo">✉️ bakerjoo.id@gmail.com</a>
       <p class="kontak-teks">WhatsApp: 0816-1901-204 · Email: bakerjoo.id@gmail.com</p>
+      <div class="info-toko">
+        <div class="info-kotak">
+          <h3>📍 Alamat Toko</h3>
+          <p>Jl. Matoa II, Blok F2 No. 7<br>Pondok Aren, Tangerang Selatan</p>
+          <p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Matoa%20II%20Blok%20F2%20No.%207%2C%20Pondok%20Aren%2C%20Tangerang%20Selatan" target="_blank" rel="noopener">Buka di Google Maps →</a></p>
+        </div>
+        <div class="info-kotak">
+          <h3>🕗 Jam Buka</h3>
+          <p>08.00 – 17.00 WIB</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- ===== BAGIAN BAWAH ===== -->
   <footer>
     <div class="wadah">
-      © 2026 Bakerjoo · Roti &amp; Pastry
+      © 2026 Bakerjoo · Jl. Matoa II, Blok F2 No. 7, Pondok Aren, Tangerang Selatan · Buka 08.00 – 17.00 WIB
     </div>
   </footer>
 
