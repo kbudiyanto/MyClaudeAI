@@ -1,0 +1,17 @@
+Tiga Tips Sederhana untuk Pemula yang Baru Belajar Memakai AI
+==============================================================
+
+1. Tulis permintaan yang jelas dan spesifik
+   Jelaskan apa yang kamu mau, untuk siapa, dan dalam bentuk apa.
+   Contoh: daripada "buatkan tulisan tentang kopi", coba
+   "buatkan 3 paragraf singkat tentang manfaat kopi untuk pelajar SMA".
+
+2. Jangan ragu bertanya lanjutan dan memperbaiki
+   Jawaban pertama belum tentu sempurna. Minta AI menyederhanakan,
+   memperpendek, memberi contoh, atau mengubah gaya bahasanya.
+   Anggap seperti mengobrol, bukan sekali tanya langsung selesai.
+
+3. Selalu periksa kembali hasilnya
+   AI bisa saja keliru, terutama soal fakta, angka, atau tanggal.
+   Cek ulang informasi penting ke sumber tepercaya, dan jangan
+   membagikan data pribadi yang sensitif (kata sandi, PIN, dll.).
